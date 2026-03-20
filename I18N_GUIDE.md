@@ -6,7 +6,7 @@ The DurgaMaa React frontend now uses **i18next** for bilingual support (English 
 
 ---
 
-## Setup Status
+## Setup Status, Test
 
 ✅ **Completed:**
 - i18next dependencies installed
