@@ -1,0 +1,30 @@
+# Ignore nested git repos (frontend/backend/durgamaa-ms each have their own history)
+**/.git/
+
+# Node build outputs
+**/node_modules/
+**/dist/
+**/build/
+
+# Java build outputs
+**/target/
+
+# Env files (avoid committing secrets/config)
+**/.env
+**/.env.*
+
+# IDE
+.idea/
+.vscode/
+
+# Local logs / uploaded files
+logs/
+**/uploads/
+
+# Keys/secrets (adjust if you intentionally commit any of these)
+**/*.pem
+**/*.key
+**/*.p12
+**/aws_Key/
+**/ngrok/
+**/ngrok.zip
