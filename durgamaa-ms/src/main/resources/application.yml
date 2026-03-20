@@ -1,0 +1,113 @@
+# DurgaMaa Application - Default Configuration
+# Uses PostgreSQL database (no in-memory DB)
+
+spring:
+  application:
+    name: durgamaa-ms
+  
+  profiles:
+    active: dev
+  
+  # PostgreSQL Database Configuration
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:durgamaa_db}?sslmode=disable
+    driver-class-name: org.postgresql.Driver
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD:S@ubhash24}
+  
+  # JPA Configuration
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  
+  # Multipart File Upload
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 10MB
+      max-request-size: 10MB
+      file-size-threshold: 2KB
+  
+  # Session Configuration
+  session:
+    timeout: 5m
+    cookie:
+      http-only: true
+      secure: false
+      max-age: 300
+
+# Server Configuration
+server:
+  port: 8081
+  compression:
+    enabled: true
+    mime-types: text/html,text/xml,text/plain,text/css,application/javascript,application/json
+  
+  servlet:
+    context-path: /
+    session:
+      timeout: 5m
+
+# Actuator Configuration
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: when-authorized
+  info:
+    env:
+      enabled: true
+
+# Application-specific Configuration
+app:
+  donation:
+    target-amount: 5000000
+  media:
+    upload-dir: ./uploads/events
+    soft-delete:
+      enabled: true
+      auto-restore: true
+  team:
+    upload-dir: ./uploads/team
+  messaging:
+    enabled: true
+    temple-name: Durga Maa Temple
+    twilio:
+      account-sid: ${TWILIO_ACCOUNT_SID:}
+      auth-token: ${TWILIO_AUTH_TOKEN:}
+      from-number: ${TWILIO_FROM_NUMBER:}
+      whatsapp-from: ${TWILIO_WHATSAPP_FROM:}
+
+# Logging Configuration (Local)
+# Logs to file for troubleshooting on EC2
+logging:
+  level:
+    root: INFO
+    com.durgamandir: INFO
+    org.springframework.web: WARN
+    org.springframework.security: WARN
+    org.hibernate.SQL: WARN
+  
+  file:
+    name: D:/Learning/GenAI/DurgaMaa/logs/durgamaa.log
+    max-size: 10MB
+    max-history: 7
+    total-size-cap: 100MB
+  
+  pattern:
+    file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
+  
+  logback:
+    rollingpolicy:
+      max-file-size: 10MB
+      max-history: 7
+      total-size-cap: 100MB

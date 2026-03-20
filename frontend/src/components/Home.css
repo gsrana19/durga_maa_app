@@ -1,0 +1,463 @@
+.home {
+  padding: 20px 0;
+}
+
+.hero {
+  position: relative;
+  padding: 120px 20px;
+  min-height: 70vh;
+  background-size: 100% auto;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  border-radius: 15px;
+  margin-bottom: 50px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: #f5f5f5;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.4) 0%,
+    rgba(0, 0, 0, 0.5) 50%,
+    rgba(0, 0, 0, 0.4) 100%
+  );
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 1200px;
+  width: 100%;
+  padding: 20px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.hero-title {
+  font-size: 3rem;
+  color: #FFFFFF;
+  margin-bottom: 25px;
+  font-weight: bold;
+  line-height: 1.4;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8), 0 0 20px rgba(255, 153, 51, 0.5);
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  color: #FFFFFF;
+  margin-bottom: 35px;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8);
+  font-weight: 500;
+}
+
+.btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #FF9933 0%, #FF6600 100%);
+  color: white;
+  box-shadow: 0 4px 15px rgba(255, 153, 51, 0.6), 0 0 20px rgba(0, 0, 0, 0.3);
+  font-weight: bold;
+  padding: 15px 35px;
+  font-size: 1.1rem;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 153, 51, 0.8), 0 0 30px rgba(0, 0, 0, 0.4);
+}
+
+.temple-info {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  margin-bottom: 40px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.temple-info h2 {
+  color: #FF9933;
+  margin-bottom: 15px;
+}
+
+.temple-info p {
+  color: #666;
+  line-height: 1.8;
+  margin-bottom: 10px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin: 50px 0;
+}
+
+.feature-card {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+  display: block;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 16px rgba(255, 153, 51, 0.3);
+}
+
+.feature-card:active {
+  transform: translateY(-5px);
+}
+
+.feature-icon {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.feature-card h3 {
+  color: #FF9933;
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+}
+
+.feature-card p {
+  color: #666;
+  line-height: 1.6;
+}
+
+.timings {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  margin-top: 50px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.timings h2 {
+  text-align: center;
+  color: #FF9933;
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+.timings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.timing-item {
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  border-radius: 10px;
+}
+
+.timing-item h4 {
+  color: #FF9933;
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.timing-item p {
+  color: #666;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+/* Team Members Section */
+/* Priests Grid - One photo per row, centered */
+.team-members-priests-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+  margin-bottom: 50px;
+}
+
+.team-members-priests-grid .team-member-card {
+  max-width: 350px;
+  width: 100%;
+}
+
+/* Regular Team Members Grid - Three per row */
+.team-members-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.team-member-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+  display: flex;
+  flex-direction: column;
+}
+
+.team-member-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(255, 153, 51, 0.3);
+}
+
+.team-member-image-container {
+  width: 100%;
+  min-height: 300px;
+  max-height: 400px;
+  overflow: hidden;
+  background: #f5f5f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+.team-member-image {
+  width: 100%;
+  height: auto;
+  max-height: 380px;
+  object-fit: contain;
+  transition: transform 0.3s;
+  border-radius: 8px;
+}
+
+.team-member-card:hover .team-member-image {
+  transform: scale(1.05);
+}
+
+.team-member-info {
+  padding: 20px;
+  text-align: center;
+  background: white;
+}
+
+.team-member-name {
+  color: #FF9933;
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+  margin-top: 0;
+}
+
+.team-member-position {
+  color: #666;
+  font-size: 1rem;
+  margin: 0 0 8px 0;
+  font-style: italic;
+}
+
+.team-member-mobile {
+  color: #888;
+  font-size: 0.9rem;
+  margin: 0;
+  margin-top: 4px;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 500px;
+    padding: 80px 20px;
+    background-attachment: scroll;
+  }
+  
+  .hero-title {
+    font-size: 1.8rem;
+    line-height: 1.3;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.1rem;
+  }
+  
+  .features {
+    grid-template-columns: 1fr;
+  }
+  
+  .timings-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .timings {
+    padding: 20px;
+  }
+  
+  /* Priests grid - responsive */
+  .team-members-priests-grid {
+    padding: 0 10px;
+  }
+  
+  .team-members-priests-grid .team-member-card {
+    max-width: 100%;
+  }
+  
+  /* Regular team grid - 2 columns on tablet, 1 on mobile */
+  .team-members-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  
+  .team-member-image-container {
+    min-height: 250px;
+    max-height: 300px;
+    padding: 8px;
+  }
+  
+  .team-member-image {
+    max-height: 280px;
+  }
+  
+  .team-member-name {
+    font-size: 1.1rem;
+  }
+  
+  .team-member-position {
+    font-size: 0.9rem;
+  }
+}
+
+/* Extra small screens - single column for all */
+@media (max-width: 480px) {
+  .team-members-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Temple Location Section */
+.temple-location {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.temple-location h2 {
+  text-align: center;
+  color: #FF9933;
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+.location-content {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.map-container {
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.map-container iframe {
+  display: block;
+  width: 100%;
+  min-height: 450px;
+}
+
+.location-address {
+  text-align: center;
+  padding: 20px;
+}
+
+.address-text {
+  color: #666;
+  line-height: 1.8;
+  margin-bottom: 25px;
+  font-size: 1.1rem;
+}
+
+.address-text strong {
+  color: #FF9933;
+  font-size: 1.2rem;
+}
+
+.maps-btn {
+  margin-top: 15px;
+  padding: 15px 35px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  transition: all 0.3s;
+}
+
+.maps-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 153, 51, 0.8);
+}
+
+.maps-btn:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .temple-location {
+    padding: 20px;
+  }
+  
+  .map-container iframe {
+    min-height: 350px;
+  }
+  
+  .address-text {
+    font-size: 1rem;
+  }
+  
+  .maps-btn {
+    width: 100%;
+    padding: 12px 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .map-container iframe {
+    min-height: 300px;
+  }
+  
+  .temple-location h2 {
+    font-size: 1.5rem;
+  }
+}
